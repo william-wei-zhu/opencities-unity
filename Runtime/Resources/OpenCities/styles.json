@@ -1,0 +1,659 @@
+{
+ "stjohns": {
+  "walls": [
+   "#dcdad1",
+   "#8f5546",
+   "#b3b5b1",
+   "#c9c0ab",
+   "#7f8a92",
+   "#a99f8e"
+  ],
+  "roofs": [
+   "#6c6d70",
+   "#85837f",
+   "#57595d"
+  ],
+  "ground": "#9b998f",
+  "road": "#626367",
+  "green": "#647f47",
+  "tiles": [
+   "#47484c",
+   "#54514f",
+   "#5b4640",
+   "#454f58"
+  ],
+  "glass": 0.3,
+  "conifers": true
+ },
+ "city": {
+  "walls": [
+   "#b9b2a4",
+   "#a4694f",
+   "#cdc3b1",
+   "#97989a",
+   "#d6cdbd",
+   "#8f7a68"
+  ],
+  "roofs": [
+   "#a6a5a2",
+   "#8a8987",
+   "#c9c6c0"
+  ],
+  "ground": "#a19e96",
+  "road": "#66666a",
+  "green": "#647b4c"
+ },
+ "vancouver": {
+  "walls": [
+   "#9aaeb5",
+   "#d8d2c7",
+   "#94afab",
+   "#b8c6c7",
+   "#b4866f",
+   "#d3dad7"
+  ],
+  "roofs": [
+   "#97a3a6",
+   "#828e94",
+   "#b9c1bf"
+  ],
+  "ground": "#a29f96",
+  "road": "#62676e",
+  "green": "#537a50",
+  "tiles": [
+   "#696e73",
+   "#586165",
+   "#875d51"
+  ]
+ },
+ "newengland": {
+  "walls": [
+   "#e9e5dc",
+   "#a2553f",
+   "#f0ede6",
+   "#8e5344",
+   "#d5cbb8",
+   "#b7b9b5"
+  ],
+  "roofs": [
+   "#6b6d70",
+   "#84807a",
+   "#54585c"
+  ],
+  "ground": "#98a07f",
+  "road": "#67676b",
+  "green": "#66804b",
+  "tiles": [
+   "#5d6166",
+   "#6f6a65",
+   "#4f5459",
+   "#7a5a4c"
+  ]
+ },
+ "stockholm": {
+  "walls": [
+   "#dcb878",
+   "#d9a869",
+   "#e3cfa6",
+   "#cf9c7c",
+   "#ded6c6",
+   "#a8604a",
+   "#c9b79a"
+  ],
+  "roofs": [
+   "#55575a",
+   "#6c6d6e",
+   "#86857f"
+  ],
+  "ground": "#a09c93",
+  "road": "#636468",
+  "green": "#5f7b46",
+  "tiles": [
+   "#46484b",
+   "#55565a",
+   "#9a5743",
+   "#84503f"
+  ],
+  "glass": 0.4
+ },
+ "london": {
+  "walls": [
+   "#a58d62",
+   "#8f5a46",
+   "#cfcabd",
+   "#b39a6c",
+   "#e2dccd",
+   "#9a958a"
+  ],
+  "roofs": [
+   "#7d7f80",
+   "#94928d",
+   "#62676b"
+  ],
+  "ground": "#a09c93",
+  "road": "#5f6064",
+  "green": "#5f7d47",
+  "tiles": [
+   "#565c62",
+   "#666a6d",
+   "#7a5546",
+   "#4d5358"
+  ],
+  "glass": 0.6
+ },
+ "northern": {
+  "walls": [
+   "#8d4f3e",
+   "#a05f49",
+   "#7c493c",
+   "#b9a183",
+   "#b0705a",
+   "#cabda6",
+   "#94908a"
+  ],
+  "roofs": [
+   "#84868a",
+   "#96948f",
+   "#6b7075"
+  ],
+  "ground": "#9c998f",
+  "road": "#5f6064",
+  "green": "#5c7c45",
+  "tiles": [
+   "#53595f",
+   "#60656a",
+   "#4a5056",
+   "#6f5148"
+  ],
+  "glass": 0.6
+ },
+ "tokyo": {
+  "walls": [
+   "#dcd3c3",
+   "#b8b2a7",
+   "#c6a98a",
+   "#e6e1d6",
+   "#9c7a64",
+   "#cdbb9e"
+  ],
+  "roofs": [
+   "#b0aea6",
+   "#8d938e",
+   "#c9c5ba"
+  ],
+  "ground": "#a5a197",
+  "road": "#5f6165",
+  "green": "#5c7a47",
+  "tiles": [
+   "#565b61",
+   "#636a72",
+   "#4e5a68",
+   "#6e6a66"
+  ],
+  "glass": 0.5
+ },
+ "bordeaux": {
+  "walls": [
+   "#d9c8a4",
+   "#cdb98f",
+   "#e2d5b8",
+   "#c4b08a",
+   "#bcae93",
+   "#ddd0b4",
+   "#e4dccb"
+  ],
+  "roofs": [
+   "#a8a49b",
+   "#8f8e8a",
+   "#bdb8ad"
+  ],
+  "ground": "#aca28f",
+  "road": "#676768",
+  "green": "#607b46",
+  "tiles": [
+   "#b27d5f",
+   "#a5694d",
+   "#bd8d6e",
+   "#97644c"
+  ],
+  "glass": 0.2
+ },
+ "rio": {
+  "walls": [
+   "#e6e1d6",
+   "#d8cdb9",
+   "#c9c3b7",
+   "#efece4",
+   "#c9ae93",
+   "#b9b6ae"
+  ],
+  "roofs": [
+   "#b5b0a6",
+   "#9a968f",
+   "#c4beb2"
+  ],
+  "ground": "#aea798",
+  "road": "#626367",
+  "green": "#4d6b3a",
+  "tiles": [
+   "#a8674a",
+   "#b0755a",
+   "#94604a",
+   "#a98068"
+  ],
+  "glass": 0.35
+ },
+ "hong-kong": {
+  "walls": [
+   "#d9d2c5",
+   "#c9b9a6",
+   "#bfc4c3",
+   "#e2ddd2",
+   "#c4a898",
+   "#a9b3b6"
+  ],
+  "roofs": [
+   "#a3a29c",
+   "#8b8d8a",
+   "#bbb8af"
+  ],
+  "ground": "#a09d95",
+  "road": "#5e6064",
+  "green": "#4c6e40",
+  "glass": 0.45
+ },
+ "portugal": {
+  "walls": [
+   "#efece4",
+   "#e8e2d5",
+   "#f0eeea",
+   "#e3d6bd",
+   "#dcd4c4",
+   "#e6d3c3"
+  ],
+  "roofs": [
+   "#b9aa9a",
+   "#a39a8f",
+   "#c9c0b3"
+  ],
+  "ground": "#aea594",
+  "road": "#66666a",
+  "green": "#66784a",
+  "tiles": [
+   "#b0694c",
+   "#a65f45",
+   "#b97656",
+   "#9a5a44"
+  ],
+  "glass": 0.25
+ },
+ "singapore": {
+  "walls": [
+   "#e4dfd3",
+   "#cfd3d2",
+   "#d9c9ae",
+   "#ece8de",
+   "#c4b5a3",
+   "#a9b6bb"
+  ],
+  "roofs": [
+   "#b3b0a8",
+   "#94979a",
+   "#cbc7bd"
+  ],
+  "ground": "#a6a297",
+  "road": "#606266",
+  "green": "#4f7a3f",
+  "tiles": [
+   "#a5634a",
+   "#b0705a",
+   "#8f5a47",
+   "#96705c"
+  ],
+  "glass": 0.5
+ },
+ "chiang-mai": {
+  "walls": [
+   "#e6dfd0",
+   "#d8ccb6",
+   "#efeae0",
+   "#c9b295",
+   "#b98c6a",
+   "#cfcac0",
+   "#a98a6c"
+  ],
+  "roofs": [
+   "#b3aea4",
+   "#97938c",
+   "#c6c0b4"
+  ],
+  "ground": "#a8a08e",
+  "road": "#656567",
+  "green": "#567c40",
+  "tiles": [
+   "#a65b3f",
+   "#8a5342",
+   "#b56f4b",
+   "#7d6a5e",
+   "#8c8a86"
+  ],
+  "glass": 0.15
+ },
+ "pattaya": {
+  "walls": [
+   "#ebe8e0",
+   "#ded9cd",
+   "#e6dcc6",
+   "#f0eeea",
+   "#cbc6bc",
+   "#b1bcc0",
+   "#dcc7ae"
+  ],
+  "roofs": [
+   "#b4b0a7",
+   "#97958f",
+   "#c9c4b9"
+  ],
+  "ground": "#a3a187",
+  "road": "#646567",
+  "green": "#557f43",
+  "tiles": [
+   "#b5663f",
+   "#a2553d",
+   "#7f7f7e",
+   "#bd7950",
+   "#94604c"
+  ],
+  "glass": 0.35
+ },
+ "ayutthaya": {
+  "walls": [
+   "#e4ddcf",
+   "#d6c9b2",
+   "#e9e5da",
+   "#c9b79c",
+   "#b89a7c",
+   "#cbc8bf"
+  ],
+  "roofs": [
+   "#b0aca3",
+   "#97938c",
+   "#c4beb2"
+  ],
+  "ground": "#aba189",
+  "road": "#646567",
+  "green": "#5a8044",
+  "tiles": [
+   "#a85c40",
+   "#8f5644",
+   "#b8754f",
+   "#7d7e7f",
+   "#6f8291"
+  ],
+  "glass": 0.25
+ },
+ "bangkok": {
+  "walls": [
+   "#ded8cb",
+   "#cfc8ba",
+   "#d9c8ae",
+   "#e8e4da",
+   "#bdb9b0",
+   "#a8b4b9",
+   "#d2bba2"
+  ],
+  "roofs": [
+   "#aaa69d",
+   "#8f8d88",
+   "#c3bdb1"
+  ],
+  "ground": "#a5a095",
+  "road": "#626365",
+  "green": "#4f7a40",
+  "tiles": [
+   "#a75f43",
+   "#8b5344",
+   "#77787a",
+   "#b3714f",
+   "#96705c"
+  ],
+  "glass": 0.4
+ },
+ "honolulu": {
+  "walls": [
+   "#e8e3d8",
+   "#d9cdb8",
+   "#efece4",
+   "#cdc6ba",
+   "#dcc3ac",
+   "#b7c2c3"
+  ],
+  "roofs": [
+   "#b9b5ac",
+   "#9b9b98",
+   "#cfcac0"
+  ],
+  "ground": "#a8a190",
+  "road": "#636467",
+  "green": "#587a40",
+  "tiles": [
+   "#7d7f7c",
+   "#6d7a6c",
+   "#8a7263",
+   "#a08f80",
+   "#94604c"
+  ],
+  "glass": 0.35
+ },
+ "warsaw": {
+  "walls": [
+   "#d8cfbd",
+   "#c9c5bc",
+   "#dcc9a4",
+   "#b9b8b3",
+   "#cdb596",
+   "#e2ddd1"
+  ],
+  "roofs": [
+   "#9d9c98",
+   "#86878a",
+   "#b8b6b0"
+  ],
+  "ground": "#9d9b90",
+  "road": "#626468",
+  "green": "#5f7b45",
+  "tiles": [
+   "#9a5a45",
+   "#a9684e",
+   "#84503f",
+   "#77706b"
+  ],
+  "glass": 0.45
+ },
+ "gdansk": {
+  "walls": [
+   "#b0705a",
+   "#d9ceb8",
+   "#cfae7c",
+   "#c9c5bc",
+   "#c99a86",
+   "#b4bda9",
+   "#e2dccf"
+  ],
+  "roofs": [
+   "#9d9c98",
+   "#86878a",
+   "#b8b6b0"
+  ],
+  "ground": "#9d9a8f",
+  "road": "#626468",
+  "green": "#5c7b46",
+  "tiles": [
+   "#b5583b",
+   "#a94d33",
+   "#bf6542",
+   "#9c4a34",
+   "#84695e"
+  ],
+  "glass": 0.4
+ },
+ "prague": {
+  "walls": [
+   "#e0d2b4",
+   "#d8c193",
+   "#e6dcc8",
+   "#d3b99a",
+   "#cfc8b8",
+   "#dfc9b0"
+  ],
+  "roofs": [
+   "#9b9a96",
+   "#83858a",
+   "#b5b2ab"
+  ],
+  "ground": "#a09a8f",
+  "road": "#67676a",
+  "green": "#5f7a46",
+  "tiles": [
+   "#a65f45",
+   "#94553f",
+   "#b56b4e",
+   "#7d4a3a"
+  ],
+  "glass": 0.35
+ },
+ "washington": {
+  "walls": [
+   "#8e5344",
+   "#a56c57",
+   "#cdc3b1",
+   "#b6aca0",
+   "#a5a29c",
+   "#7b8d98"
+  ],
+  "roofs": [
+   "#bbb9b4",
+   "#908e8b",
+   "#d3d1cc"
+  ],
+  "ground": "#a5a198",
+  "road": "#66666a",
+  "green": "#637a48"
+ },
+ "san-francisco": {
+  "walls": [
+   "#e4dccf",
+   "#d6c6ad",
+   "#c7cdcc",
+   "#d3b7a1",
+   "#b5a491",
+   "#ece6dc"
+  ],
+  "roofs": [
+   "#aaa59d",
+   "#8d8984",
+   "#cbc6be"
+  ],
+  "ground": "#a19d96",
+  "road": "#67676b",
+  "green": "#647b4c"
+ },
+ "dubai": {
+  "walls": [
+   "#d9ceb9",
+   "#ccbba0",
+   "#9fb2be",
+   "#e0d8c9",
+   "#8ea5b5",
+   "#bfb19a"
+  ],
+  "roofs": [
+   "#c4bdb0",
+   "#afa89c",
+   "#d2ccc0"
+  ],
+  "ground": "#c2b49a",
+  "road": "#5f6166",
+  "green": "#5c7d46",
+  "tiles": [
+   "#b58766",
+   "#a67456",
+   "#c09a7a"
+  ],
+  "glass": 1.65
+ },
+ "turku": {
+  "walls": [
+   "#d8d0bf",
+   "#c9b98d",
+   "#bdb8ae",
+   "#e4e0d6",
+   "#97604e",
+   "#b9a994"
+  ],
+  "roofs": [
+   "#878683",
+   "#95938f",
+   "#a9a29a",
+   "#787873"
+  ],
+  "ground": "#a09e95",
+  "road": "#646569",
+  "green": "#627a48",
+  "tiles": [
+   "#888979",
+   "#686d5d",
+   "#555d51",
+   "#7d5a4c",
+   "#9c9889"
+  ],
+  "glass": 0.4
+ },
+ "fiordland": {
+  "walls": [
+   "#7d6a57",
+   "#8d8f8a",
+   "#a39a88",
+   "#6a6f6b",
+   "#5f6f62",
+   "#b0a995"
+  ],
+  "roofs": [
+   "#5d6664",
+   "#747a79",
+   "#4f5f55"
+  ],
+  "ground": "#8d8f80",
+  "road": "#6d6e6c",
+  "green": "#4c6640",
+  "tiles": [
+   "#54625a",
+   "#666b6b",
+   "#5a5650"
+  ]
+ },
+ "park": {
+  "walls": [
+   "#8a6b50",
+   "#7a5f49",
+   "#a08a70",
+   "#93765a",
+   "#b3a48e",
+   "#6d5a48"
+  ],
+  "roofs": [
+   "#6b6d70",
+   "#5c6b58",
+   "#7a6a5a"
+  ],
+  "ground": "#a39f92",
+  "road": "#77756f",
+  "green": "#6d7f4d",
+  "tiles": [
+   "#5c6b58",
+   "#6b5d50",
+   "#565b5e"
+  ],
+  "conifers": true
+ }
+}

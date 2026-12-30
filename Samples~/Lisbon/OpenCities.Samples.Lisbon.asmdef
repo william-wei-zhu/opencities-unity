@@ -1,0 +1,1 @@
+{ "name": "OpenCities.Samples.Lisbon", "rootNamespace": "OpenCities.Samples", "references": ["OpenCities"], "autoReferenced": true }

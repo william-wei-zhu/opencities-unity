@@ -1,0 +1,1 @@
+{ "name": "OpenCities.Editor", "rootNamespace": "OpenCities.Editor", "references": ["OpenCities"], "includePlatforms": ["Editor"], "autoReferenced": true }

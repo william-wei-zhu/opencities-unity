@@ -1,0 +1,19 @@
+{
+  "name": "dev.opencities.unity",
+  "version": "0.1.0",
+  "displayName": "OpenCities",
+  "description": "Put a real city into your Unity scene: buildings, streets, parks, water, bridges, trees and hills at real size. Free and open source, with no key and no sign-up. City data comes from OpenCities and OpenStreetMap under the ODbL, so the credit that the package shows must stay visible.",
+  "unity": "2022.3",
+  "documentationUrl": "https://github.com/william-wei-zhu/opencities-unity#readme",
+  "licensesUrl": "https://github.com/william-wei-zhu/opencities-unity/blob/main/LICENSE.md",
+  "keywords": ["city", "map", "openstreetmap", "3d", "buildings", "terrain"],
+  "author": { "name": "OpenCities", "url": "https://opencities.dev" },
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  },
+  "samples": [
+    { "displayName": "Lisbon", "description": "The center of Lisbon with a camera to fly around it.", "path": "Samples~/Lisbon" }
+  ]
+}
