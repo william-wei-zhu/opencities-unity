@@ -12,6 +12,8 @@ You need Unity 2022.3 or newer.
 2. Press **+** and choose **Add package from git URL**.
 3. Paste `https://github.com/william-wei-zhu/opencities-unity.git`.
 
+On a Mac with an Apple chip, Unity 2022.3's Package Manager needs Rosetta. If it then stops with an `xcrun` error, Apple's Git can't run as an Intel program: download this repository instead and choose **Add package from disk**.
+
 ## Your first city
 
 1. In the menu, choose **GameObject > OpenCities > City**.
@@ -78,7 +80,7 @@ You may sell a game that uses these cities. If you publish a changed version of 
 ## Good to know
 
 - **It needs the internet.** A city is downloaded each time it loads. To work offline, serve or ship the files yourself and set **Home**.
-- **Render pipelines:** it is tested with Unity's Built-in Render Pipeline. It also has a shader for the Universal Render Pipeline (URP), which hasn't been tested yet. HDRP isn't supported.
+- **Render pipelines:** it is tested in Unity 2022.3 on a Mac, with the Built-in Render Pipeline and the Universal Render Pipeline (URP). HDRP isn't supported.
 - **Shadows:** a new Unity project draws them only close to the camera. For a view over a city, raise the shadow distance in your quality settings or URP asset.
 - **What is estimated:** some building heights, and the look of most walls, windows and roofs. Building facts come from open map data and may be incomplete.
 - **It is simpler than opencities.dev.** The site's aerial photos and its most detailed landmark models aren't included.
