@@ -8,3 +8,4 @@ The first version.
 - Shows the required credit by itself.
 - Finds buildings, ground heights and latitude and longitude from a script.
 - Has a list of cities and a preview in the inspector, and a demo of Lisbon.
+- Works in the Built-in Render Pipeline and the Universal Render Pipeline (URP).
